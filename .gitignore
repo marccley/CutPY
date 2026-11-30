@@ -1,0 +1,11 @@
+# Ambiente virtual local
+.venv
+.vscode/
+
+# Executáveis e arquivos temporários do PyInstaller
+build/
+dist/
+*.spec
+
+# Cache do compilador Python
+__pycache__/
